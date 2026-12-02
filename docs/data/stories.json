@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T01:40:52.007Z",
+  "date": "2026-12-02",
+  "updated": "2026-12-02T10:36:05.073Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "World",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg"
     },
     {
       "cat": "World",
-      "title": "What Spain's election means for Europe",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "cat": "World",
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
     },
     {
       "cat": "World",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
     },
     {
       "cat": "World",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg"
     },
     {
       "cat": "Business",
@@ -96,109 +96,109 @@
     },
     {
       "cat": "Markets",
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+      "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+      "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
     },
     {
       "cat": "Markets",
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
     },
     {
       "cat": "Markets",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
     },
     {
       "cat": "Markets",
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
+      "title": "Job openings rose in October to highest level in more than two years",
+      "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
+      "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
     },
     {
       "cat": "Markets",
-      "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
-      "summary": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while consumption, real estate investment lag.",
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
     },
     {
       "cat": "Markets",
-      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-      "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year.",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
     },
     {
       "cat": "Tech & AI",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-      "summary": "\"We made our accounting folks extremely ecstatic.\"",
+      "title": "FAA&#039;s root cause analysis of nationwide ground stop may neglect bigger problem",
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg"
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "February&#039;s Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt.jpg"
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Apple launches its first (RED) products in three years",
-      "summary": "(RED) Apple products return for World AIDS day.",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "summary": "Approach can also recycle material from ground-up concrete.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup.jpg"
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo.jpg"
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "summary": "New features are rolling out on Android starting today.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg"
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-      "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8QGFHRFEW7C7Q44PEZJ0TNY/hi-training-vs-testing-data-in-machine-learning.jpg"
+      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
-      "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.",
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg"
+      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg"
     },
     {
       "cat": "Crypto",
@@ -210,27 +210,48 @@
     },
     {
       "cat": "Crypto",
-      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-      "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
+      "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Mercado Bitcoin restores more trading services after $49M hack",
-      "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+      "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg"
+      "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
-      "summary": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg"
+      "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed po",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hi",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots re",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
     },
     {
       "cat": "Science",
@@ -248,31 +269,31 @@
     },
     {
       "cat": "Science",
-      "title": "Ancient skulls challenge decades of thinking about human evolution",
-      "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints",
+      "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+      "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm"
     },
     {
-      "cat": "Science",
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, dis",
+      "cat": "Health",
+      "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+      "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health a",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm"
     },
     {
-      "cat": "Science",
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish diffe",
+      "cat": "Health",
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hi",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
     },
     {
-      "cat": "Science",
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest cr",
+      "cat": "Health",
+      "title": "Scientists discover how Viagra may help stop cancer from spreading",
+      "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with stat",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm"
     },
     {
       "cat": "Health",
@@ -296,73 +317,52 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm"
     },
     {
-      "cat": "Health",
-      "title": "A single injection could help stop osteoarthritis in its tracks",
-      "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage dest",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-      "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientist",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "Ancient skulls challenge decades of thinking about human evolution",
-      "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+      "cat": "Culture",
+      "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+      "summary": "The broadcaster dropped its programme at the last minute after \"unprecedented levels of concern\" from victims' groups.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eea7/live/243e3840-ee39-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "cat": "Culture",
-      "title": "'Slopaganda' named Oxford word of the year 2026",
-      "summary": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
+      "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Huw Edwards documentary in doubt",
+      "summary": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8081/live/d00c02b0-ece5-11f1-bea7-dbdff43ac2cf.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b531/live/5f1b9890-eddf-11f1-9e92-19e263d659ed.jpg"
     },
     {
       "cat": "Culture",
-      "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
-      "summary": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
+      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ebb1/live/9882fbc0-ecb6-11f1-8c26-c73f200610dd.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8d5a/live/1aa32a90-ee19-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "Culture",
-      "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
-      "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+      "title": "Russell Brand faces new allegation as woman tells BBC of alleged sexual assault",
+      "summary": "Alexis, not her real name, says Brand sexually assaulted her shortly after meeting at a comedy club in 2006.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cq4gn9py2g42o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ac40/live/a3e856c0-ee16-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
-      "summary": "Some of the best looks from the 2026 Fashion Awards in London's Royal Albert Hall.",
+      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+      "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/06a2/live/de44f4c0-ed00-11f1-99a1-253766e7ad8b.jpg"
+      "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6e1/live/e4ae9330-edd1-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Pedro Pascal speaks of grief about his mother's death",
-      "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/038f/live/33c06790-ecb1-11f1-8c26-c73f200610dd.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7c95/live/9860dc30-ee13-11f1-a9a8-412f2227814f.jpg"
     }
   ]
 }
