@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-02",
-  "updated": "2026-12-02T10:36:05.073Z",
+  "date": "2026-12-03",
+  "updated": "2026-12-03T14:54:02.330Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "cat": "World",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "World",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
     },
     {
       "cat": "World",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "cat": "World",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg"
     },
     {
       "cat": "World",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "Business",
@@ -96,6 +96,20 @@
     },
     {
       "cat": "Markets",
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+    },
+    {
+      "cat": "Markets",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+      "cat": "Markets",
       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
       "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
       "source": "cnbc.com",
@@ -123,82 +137,68 @@
       "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
     },
     {
-      "cat": "Markets",
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
-    },
-    {
-      "cat": "Markets",
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+      "cat": "Tech & AI",
+      "title": "Flock cuts 28% of its workforce as surveillance backlash grows",
+      "summary": "Flock is realizing that mass surveillance has a PR problem.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "FAA&#039;s root cause analysis of nationwide ground stop may neglect bigger problem",
-      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA.jpg"
+      "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg"
+      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png"
     },
     {
       "cat": "Tech & AI",
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
+      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046.jpg"
+      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Making cement in seconds just needs a really big microwave",
-      "summary": "Approach can also recycle material from ground-up concrete.",
+      "title": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
+      "summary": "The test unfolded several hundred miles above Earth in late October.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205.jpg"
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "title": "Our 24 favorite Michael Caine performances",
+      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-      "summary": "New features are rolling out on Android starting today.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header.jpg"
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-      "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg"
+      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg"
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg"
     },
     {
       "cat": "Crypto",
@@ -210,27 +210,27 @@
     },
     {
       "cat": "Crypto",
-      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-      "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
+      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "summary": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg"
+      "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline.webp"
     },
     {
       "cat": "Crypto",
-      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-      "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
+      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+      "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg"
+      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-      "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
+      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+      "summary": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg"
+      "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg"
     },
     {
       "cat": "Science",
@@ -245,6 +245,13 @@
       "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hi",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
     },
     {
       "cat": "Science",
@@ -268,11 +275,11 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
     },
     {
-      "cat": "Science",
-      "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
-      "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ",
+      "cat": "Health",
+      "title": "This popular fermented food could help flush nanoplastics from your body",
+      "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions re",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm"
     },
     {
       "cat": "Health",
@@ -290,79 +297,72 @@
     },
     {
       "cat": "Health",
+      "title": "A common vitamin could help fight fatty liver disease at its roots",
+      "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering f",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm"
+    },
+    {
+      "cat": "Health",
+      "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+      "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men&#039;s lifespan by nearly one year. The surprising absence of a similar effect in women points ",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm"
+    },
+    {
+      "cat": "Health",
       "title": "Scientists discover how Viagra may help stop cancer from spreading",
       "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with stat",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm"
     },
     {
-      "cat": "Health",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can b",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "Vitamin B12 may be far more important for healthy aging than we thought",
-      "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrup",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
-      "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while re",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm"
+      "cat": "Culture",
+      "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+      "summary": "Pushing Daisies creator Bryan Fuller describes him as the \"epitome of professionalism and comedic genius\".",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0970/live/ae5f10a0-eef5-11f1-bfc2-e5f6281f8821.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
-      "summary": "The broadcaster dropped its programme at the last minute after \"unprecedented levels of concern\" from victims' groups.",
+      "title": "How Sir Michael Caine had the last laugh with his film flops",
+      "summary": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "cat": "Culture",
+      "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
+      "summary": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/062d/live/f272faa0-ee72-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "cat": "Culture",
+      "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+      "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61e0/live/633b8b00-ee35-11f1-9d3a-1beaa81e5006.jpg"
+    },
+    {
+      "cat": "Culture",
+      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
+      "summary": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eea7/live/243e3840-ee39-11f1-a094-5fdc692f3e33.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6d87/live/49fe13c0-ee48-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Huw Edwards documentary in doubt",
-      "summary": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+      "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
+      "summary": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b531/live/5f1b9890-eddf-11f1-9e92-19e263d659ed.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-      "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8d5a/live/1aa32a90-ee19-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Russell Brand faces new allegation as woman tells BBC of alleged sexual assault",
-      "summary": "Alexis, not her real name, says Brand sexually assaulted her shortly after meeting at a comedy club in 2006.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gn9py2g42o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ac40/live/a3e856c0-ee16-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
-      "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6e1/live/e4ae9330-edd1-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-      "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7c95/live/9860dc30-ee13-11f1-a9a8-412f2227814f.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ck1ew4vl5n1yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/db17/live/09eed610-e42b-11f1-bdfb-a33543c4dc85.jpg"
     }
   ]
 }
