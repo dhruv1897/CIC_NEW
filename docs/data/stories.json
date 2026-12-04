@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T14:54:02.330Z",
+  "date": "2026-12-04",
+  "updated": "2026-12-04T20:37:35.660Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "World",
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
     },
     {
       "cat": "World",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "World",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"
     },
     {
       "cat": "World",
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
     },
     {
       "cat": "World",
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
     },
     {
       "cat": "Business",
@@ -96,141 +96,155 @@
     },
     {
       "cat": "Markets",
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+    },
+    {
+      "cat": "Markets",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+      "cat": "Markets",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+    },
+    {
+      "cat": "Markets",
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+    },
+    {
+      "cat": "Markets",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "summary": "Trump said the pair discussed the economy and the labor market.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+    },
+    {
+      "cat": "Markets",
       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
       "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
       "source": "cnbc.com",
       "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
     },
     {
-      "cat": "Markets",
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
-    },
-    {
-      "cat": "Markets",
-      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-      "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
-    },
-    {
-      "cat": "Markets",
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
-    },
-    {
-      "cat": "Markets",
-      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-      "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
-    },
-    {
-      "cat": "Markets",
-      "title": "Job openings rose in October to highest level in more than two years",
-      "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+      "cat": "Tech & AI",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Flock cuts 28% of its workforce as surveillance backlash grows",
-      "summary": "Flock is realizing that mass surveillance has a PR problem.",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest.jpg"
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-      "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS.jpg"
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png"
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+      "title": "Robot dogs and drones win DARPA&#039;s disaster triage challenge",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg"
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large.jpeg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Here&#039;s what we know about China&#039;s recent test of a space weapon",
-      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Our 24 favorite Michael Caine performances",
-      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg"
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-      "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg"
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-      "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
+      "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg"
+      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png"
     },
     {
       "cat": "Crypto",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png"
     },
     {
       "cat": "Crypto",
-      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-      "summary": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline.webp"
+      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-      "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg"
+      "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears.webp"
     },
     {
       "cat": "Crypto",
-      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-      "summary": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.",
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg"
+      "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats f",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this swi",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
     },
     {
       "cat": "Science",
@@ -248,31 +262,17 @@
     },
     {
       "cat": "Science",
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to ",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+    },
+    {
+      "cat": "Science",
       "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
       "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
-    },
-    {
-      "cat": "Science",
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots re",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
-    },
-    {
-      "cat": "Science",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can b",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
-    },
-    {
-      "cat": "Science",
-      "title": "This bullet-stopping metal foam could make cars dramatically safer",
-      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively w",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
     },
     {
       "cat": "Health",
@@ -280,6 +280,13 @@
       "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions re",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm"
+    },
+    {
+      "cat": "Health",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this swi",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
     },
     {
       "cat": "Health",
@@ -310,59 +317,52 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm"
     },
     {
-      "cat": "Health",
-      "title": "Scientists discover how Viagra may help stop cancer from spreading",
-      "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with stat",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm"
+      "cat": "Culture",
+      "title": "Celine Dion announces first UK concerts in eight years",
+      "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/85e6/live/d06bde40-f00c-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
-      "summary": "Pushing Daisies creator Bryan Fuller describes him as the \"epitome of professionalism and comedic genius\".",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0970/live/ae5f10a0-eef5-11f1-bfc2-e5f6281f8821.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
     },
     {
       "cat": "Culture",
-      "title": "How Sir Michael Caine had the last laugh with his film flops",
-      "summary": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+      "summary": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8206/live/eb394850-efcd-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
-      "summary": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
+      "title": "GB News loses legal challenge over £100,000 Ofcom fine",
+      "summary": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/062d/live/f272faa0-ee72-11f1-99a1-253766e7ad8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/63f2/live/8393d750-effb-11f1-9413-21c989950c18.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-      "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61e0/live/633b8b00-ee35-11f1-9d3a-1beaa81e5006.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
-      "summary": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
+      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+      "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6d87/live/49fe13c0-ee48-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
-      "summary": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ew4vl5n1yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/db17/live/09eed610-e42b-11f1-bdfb-a33543c4dc85.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg"
     }
   ]
 }
