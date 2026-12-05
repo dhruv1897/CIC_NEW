@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T20:37:35.660Z",
+  "date": "2026-12-05",
+  "updated": "2026-12-05T20:14:58.171Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
     },
     {
       "cat": "World",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
     },
     {
       "cat": "World",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     },
     {
       "cat": "World",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
     },
     {
       "cat": "World",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
     },
     {
       "cat": "World",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
     },
     {
       "cat": "Business",
@@ -96,6 +96,13 @@
     },
     {
       "cat": "Markets",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+    },
+    {
+      "cat": "Markets",
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
       "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
       "source": "cnbc.com",
@@ -130,11 +137,44 @@
       "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
     },
     {
-      "cat": "Markets",
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+      "cat": "Tech & AI",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity.jpg"
+    },
+    {
+      "cat": "Tech & AI",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin.jpg"
+    },
+    {
+      "cat": "Tech & AI",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg"
+    },
+    {
+      "cat": "Tech & AI",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820.jpg"
+    },
+    {
+      "cat": "Tech & AI",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags.jpg"
     },
     {
       "cat": "Tech & AI",
@@ -145,92 +185,59 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty.jpg"
     },
     {
-      "cat": "Tech & AI",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Robot dogs and drones win DARPA&#039;s disaster triage challenge",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large.jpeg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Research roundup: 6 cool science stories we almost missed",
-      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone.jpg"
+      "cat": "Crypto",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "source": "cointelegraph.com",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg"
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Token Terminal to acquire Artemis’ crypto data business",
-      "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png"
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "CFTC sets out public-interest test for prediction markets",
-      "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png"
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-      "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg"
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-      "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears.webp"
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
     },
     {
-      "cat": "Crypto",
-      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-      "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
-      "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
+      "cat": "Science",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden me",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
     },
     {
       "cat": "Science",
@@ -241,6 +248,13 @@
     },
     {
       "cat": "Science",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapi",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+    },
+    {
+      "cat": "Science",
       "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
       "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this swi",
       "source": "sciencedaily.com",
@@ -248,31 +262,24 @@
     },
     {
       "cat": "Science",
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed po",
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that o",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
     },
     {
       "cat": "Science",
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hi",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been ",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
     },
     {
-      "cat": "Science",
-      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
-      "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to ",
+      "cat": "Health",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden me",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
-    },
-    {
-      "cat": "Science",
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
     },
     {
       "cat": "Health",
@@ -280,6 +287,13 @@
       "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions re",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm"
+    },
+    {
+      "cat": "Health",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapi",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
     },
     {
       "cat": "Health",
@@ -297,24 +311,18 @@
     },
     {
       "cat": "Health",
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hi",
+      "title": "Scientists discover a hidden backup power system inside the heart",
+      "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energ",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
     },
     {
-      "cat": "Health",
-      "title": "A common vitamin could help fight fatty liver disease at its roots",
-      "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering f",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
-      "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men&#039;s lifespan by nearly one year. The surprising absence of a similar effect in women points ",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm"
+      "cat": "Culture",
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+      "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6f3d/live/8cea8c90-e434-11f1-99a1-253766e7ad8b.png"
     },
     {
       "cat": "Culture",
@@ -334,6 +342,14 @@
     },
     {
       "cat": "Culture",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg"
+    },
+    {
+      "cat": "Culture",
       "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
       "summary": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
       "source": "bbc.co.uk",
@@ -347,22 +363,6 @@
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/63f2/live/8393d750-effb-11f1-9413-21c989950c18.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-      "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/841e/live/48028b60-efc8-11f1-99a1-253766e7ad8b.jpg"
     }
   ]
 }
