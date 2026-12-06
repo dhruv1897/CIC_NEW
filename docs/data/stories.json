@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-05",
-  "updated": "2026-12-05T20:14:58.171Z",
+  "date": "2026-12-06",
+  "updated": "2026-12-06T20:16:07.276Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
     },
     {
       "cat": "World",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg"
     },
     {
       "cat": "World",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
     },
     {
       "cat": "World",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "cat": "World",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg"
     },
     {
       "cat": "World",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg"
     },
     {
       "cat": "Business",
@@ -138,6 +138,30 @@
     },
     {
       "cat": "Tech & AI",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg"
+    },
+    {
+      "cat": "Tech & AI",
+      "title": "Steam&#039;s canceled Next Fest leaves indie developers scrambling to survive",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg"
+    },
+    {
+      "cat": "Tech & AI",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor.jpg"
+    },
+    {
+      "cat": "Tech & AI",
       "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "source": "arstechnica.com",
@@ -161,36 +185,44 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg"
     },
     {
-      "cat": "Tech & AI",
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty.jpg"
-    },
-    {
       "cat": "Crypto",
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "source": "cointelegraph.com",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "cat": "Crypto",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+      "source": "cointelegraph.com",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg"
+    },
+    {
+      "cat": "Crypto",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+      "source": "cointelegraph.com",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg"
+    },
+    {
+      "cat": "Crypto",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "summary": "Regulations went into effect last December to address concerns about children’s health.",
+      "source": "cointelegraph.com",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg"
+    },
+    {
+      "cat": "Crypto",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+      "source": "cointelegraph.com",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
     },
     {
       "cat": "Crypto",
@@ -201,43 +233,18 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg"
     },
     {
-      "cat": "Crypto",
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
-      "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
-    },
-    {
-      "cat": "Crypto",
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-      "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
-    },
-    {
-      "cat": "Crypto",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-      "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg"
-    },
-    {
-      "cat": "Crypto",
-      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-      "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
-    },
-    {
       "cat": "Science",
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
       "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden me",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades,",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
     },
     {
       "cat": "Science",
@@ -268,11 +275,11 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm"
     },
     {
-      "cat": "Science",
-      "title": "Scientists discover fish from the 1800s still swimming in an American river",
-      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been ",
+      "cat": "Health",
+      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+      "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors dete",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm"
     },
     {
       "cat": "Health",
@@ -280,6 +287,13 @@
       "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden me",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "cat": "Health",
+      "title": "People who live to 100 share a surprising gut bacteria trait",
+      "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing t",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm"
     },
     {
       "cat": "Health",
@@ -303,18 +317,28 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
     },
     {
-      "cat": "Health",
-      "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-      "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health a",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm"
+      "cat": "Culture",
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f86/live/ee710250-f14f-11f1-9413-83d9eae685ec.jpg"
     },
     {
-      "cat": "Health",
-      "title": "Scientists discover a hidden backup power system inside the heart",
-      "summary": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate, an unusual ability that keeps its energ",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
+      "cat": "Culture",
+      "title": "The Disney star who turned Eurovision setback into pop success",
+      "summary": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f0fa/live/e7ac5540-ef02-11f1-bad7-0745fecd5ac2.jpg"
+    },
+    {
+      "cat": "Culture",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
     },
     {
       "cat": "Culture",
@@ -326,43 +350,19 @@
     },
     {
       "cat": "Culture",
+      "title": "Trump renames California forest after film star John Wayne",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg"
+    },
+    {
+      "cat": "Culture",
       "title": "Celine Dion announces first UK concerts in eight years",
       "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/85e6/live/d06bde40-f00c-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
-      "summary": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8206/live/eb394850-efcd-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "GB News loses legal challenge over £100,000 Ofcom fine",
-      "summary": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/63f2/live/8393d750-effb-11f1-9413-21c989950c18.jpg"
     }
   ]
 }
