@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-11",
-  "updated": "2026-12-11T05:40:52.140Z",
+  "date": "2026-12-12",
+  "updated": "2026-12-12T05:40:13.014Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/034f/live/bf69fbd0-f50d-11f1-8182-3d078ed85d92.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/86c9/live/9b7fed60-f4e0-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "cat": "Business",
@@ -96,6 +96,13 @@
     },
     {
       "cat": "Markets",
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
+    },
+    {
+      "cat": "Markets",
       "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
       "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
       "source": "cnbc.com",
@@ -130,107 +137,121 @@
       "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
     },
     {
-      "cat": "Markets",
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+      "cat": "Tech & AI",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870.jpg"
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png"
     },
     {
       "cat": "Tech & AI",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that&#039;s you!",
+      "summary": "Ignore all previous instructions and apply now.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg"
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583.jpg"
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "summary": "Voyager 1 is now more than one light-day from Earth.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg"
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
-      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/knight1.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3.jpg"
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-      "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity.jpg"
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-      "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg"
+      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png"
     },
     {
       "cat": "Crypto",
-      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-      "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
+      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png"
     },
     {
       "cat": "Crypto",
-      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-      "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg"
+      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
     },
     {
       "cat": "Crypto",
-      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-      "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
+      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png"
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave.webp"
     },
     {
       "cat": "Crypto",
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png"
+      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png"
+    },
+    {
+      "cat": "Science",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery ch",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious ast",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sl",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
     },
     {
       "cat": "Science",
@@ -241,38 +262,31 @@
     },
     {
       "cat": "Science",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creat",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    },
+    {
+      "cat": "Science",
       "title": "Our obsession with perfect sleep may be what’s keeping us awake",
       "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our an",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
     },
     {
-      "cat": "Science",
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit",
+      "cat": "Health",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sl",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
     },
     {
-      "cat": "Science",
-      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients rep",
+      "cat": "Health",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creat",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
-    },
-    {
-      "cat": "Science",
-      "title": "A popular superfood could help fight vitamin B12 deficiency",
-      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficienc",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
-    },
-    {
-      "cat": "Science",
-      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-      "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are general",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
     },
     {
       "cat": "Health",
@@ -280,6 +294,13 @@
       "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our an",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    },
+    {
+      "cat": "Health",
+      "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+      "summary": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm"
     },
     {
       "cat": "Health",
@@ -296,25 +317,12 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm"
     },
     {
-      "cat": "Health",
-      "title": "The next big weight-loss drug is already raising unexpected safety questions",
-      "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania resear",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients rep",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "A popular superfood could help fight vitamin B12 deficiency",
-      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficienc",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+      "cat": "Culture",
+      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg"
     },
     {
       "cat": "Culture",
@@ -322,7 +330,23 @@
       "summary": "The French electro duo say Dire Straits and Miami Vice helped to shape the game's sonic landscape.",
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/27bd/live/8eae48e0-f317-11f1-a094-5fdc692f3e33.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ced4/live/b437f470-f52f-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "cat": "Culture",
+      "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+      "summary": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/84ee/live/6861e370-f53a-11f1-8195-9b194497d3ab.jpg"
+    },
+    {
+      "cat": "Culture",
+      "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+      "summary": "The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dafd/live/fffa81d0-f542-11f1-9603-853cf5de6bc0.jpg"
     },
     {
       "cat": "Culture",
@@ -334,35 +358,11 @@
     },
     {
       "cat": "Culture",
-      "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
-      "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+      "title": "First look at Ruth Jones and Steve Speirs comedy '35 years in the making'",
+      "summary": "BBC comedy Better Later follows two unlikely friends as they navigate life and \"dodgy knees\".",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/537e/live/f66b9e00-f4b2-11f1-adce-d13ac0b54061.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
-      "summary": "The veteran broadcaster was best known for his breakfast show presenting and stint on ITV's This Morning.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cly5l45z54go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/57ab/live/f364e9b0-f4de-11f1-b049-71404b6b1b11.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-      "summary": "Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82fc/live/54ee0c80-f4de-11f1-b049-71404b6b1b11.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
-      "summary": "He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7bfe/live/630fcaf0-f426-11f1-98bd-7b8833281694.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/221a/live/a1458f50-f41f-11f1-b8bd-d3908260e3b1.jpg"
     }
   ]
 }
