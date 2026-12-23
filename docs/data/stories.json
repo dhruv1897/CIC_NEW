@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22T19:02:52.339Z",
+  "date": "2026-12-23",
+  "updated": "2026-12-23T18:53:37.305Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "cat": "World",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "cat": "World",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
     },
     {
       "cat": "World",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
     },
     {
       "cat": "World",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "cat": "World",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
     },
     {
       "cat": "Business",
@@ -96,6 +96,20 @@
     },
     {
       "cat": "Markets",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+      "cat": "Markets",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+    },
+    {
+      "cat": "Markets",
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
       "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
       "source": "cnbc.com",
@@ -123,114 +137,100 @@
       "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
     },
     {
-      "cat": "Markets",
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
-    },
-    {
-      "cat": "Markets",
-      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+      "cat": "Tech & AI",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "title": "Hundreds of papers include randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328.jpg"
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg"
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "title": "Roku&#039;s home screen is recommending Fox apps following acquisition",
+      "summary": "Users can opt out of recommendations.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372.jpg"
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "Is SpaceX&#039;s Starship finally \"operational\"? Yes, with a few caveats.",
-      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293.jpg"
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401.jpg"
     },
     {
       "cat": "Tech & AI",
-      "title": "EFF&#039;s new browser extension strips Google and Bing down to Just the Links",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
       "source": "arstechnica.com",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864.png"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Vibe coders take on Strava&#039;s $80 \"Year in Sport\" paywall",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg"
     },
     {
       "cat": "Crypto",
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2.jpg"
+      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png"
     },
     {
       "cat": "Crypto",
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png"
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png"
     },
     {
       "cat": "Crypto",
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg"
+      "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-      "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png"
+      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg"
+      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg"
     },
     {
       "cat": "Science",
@@ -238,6 +238,13 @@
       "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary colli",
       "source": "sciencedaily.com",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "cat": "Science",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that conta",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
       "cat": "Science",
@@ -268,11 +275,18 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
     },
     {
-      "cat": "Science",
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the a",
+      "cat": "Health",
+      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+      "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in li",
       "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+    },
+    {
+      "cat": "Health",
+      "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+      "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyl",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
     },
     {
       "cat": "Health",
@@ -303,66 +317,52 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
     },
     {
-      "cat": "Health",
-      "title": "Two natural molecules could rival Ozempic with fewer side effects",
-      "summary": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findi",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
-    },
-    {
-      "cat": "Health",
-      "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
-      "summary": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and r",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm"
+      "cat": "Culture",
+      "title": "Five of Clint Eastwood's essential films and how to watch them",
+      "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9308/live/942787d0-fef4-11f1-b2da-2b3f653cd9b4.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-      "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e46/live/ceb2f2a0-fe0d-11f1-83aa-1be806eb3ef7.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
-      "summary": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
+      "title": "Charli XCX denies 'hurtful' claims she ripped off another artist",
+      "summary": "Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/04bb/live/c9ab6940-fe0d-11f1-946f-6352b676968a.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cqpvv2wezz1po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/be34/live/eeff8660-fee7-11f1-b9c5-a5d8fb8034de.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-      "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
+      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a392/live/a2b8fd30-fe2a-11f1-8a12-ff4890b186c7.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Actor 'giddy' at seeing himself in Adrian Mole",
-      "summary": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
+      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+      "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5746/live/6782a9e0-fdf4-11f1-aeca-836e7cd560a6.png"
+      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae51/live/b2cb4150-fe80-11f1-903c-8ff8f294da8d.jpg"
     },
     {
       "cat": "Culture",
-      "title": "Banksy artwork covered by wooden box next to a portable toilet",
-      "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9b12/live/343b5d30-fd76-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3be1/live/488bdf10-fdff-11f1-b16b-6d56b4275ee4.png"
     }
   ]
 }
