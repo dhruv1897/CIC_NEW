@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-30",
-  "updated": "2026-12-30T23:35:50.646Z",
+  "date": "2026-12-31",
+  "updated": "2026-12-31T19:42:55.919Z",
   "brand": "PULSE",
   "stories": [
     {
       "cat": "World",
       "lead": true,
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
       "cat": "World",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "cat": "World",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
     },
     {
       "cat": "World",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
       "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
     },
     {
       "cat": "Business",
@@ -96,6 +96,13 @@
     },
     {
       "cat": "Markets",
+      "title": "China's factory activity contracts for a third straight month",
+      "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+      "cat": "Markets",
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
       "source": "cnbc.com",
@@ -130,11 +137,20 @@
       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
     },
     {
-      "cat": "Markets",
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      "cat": "Tech & AI",
+      "title": "Amazon&#039;s “indigenous breads,” thought to be a fungus, were actually bread",
+      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235.jpg"
+    },
+    {
+      "cat": "Tech & AI",
+      "title": "The best cars Ars Technica drove in 2026",
+      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "source": "arstechnica.com",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026.jpg"
     },
     {
       "cat": "Tech & AI",
@@ -169,28 +185,28 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg"
     },
     {
-      "cat": "Tech & AI",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134.jpg"
-    },
-    {
-      "cat": "Tech & AI",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "source": "arstechnica.com",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
+      "cat": "Crypto",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+      "source": "cointelegraph.com",
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png"
     },
     {
       "cat": "Crypto",
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
-      "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4KQYK11EB64M604136VTA7/hackercodekeyremaster.jpg"
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes.webp"
+    },
+    {
+      "cat": "Crypto",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+      "source": "cointelegraph.com",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png"
     },
     {
       "cat": "Crypto",
@@ -202,35 +218,19 @@
     },
     {
       "cat": "Crypto",
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg"
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6R6HFGR0ZQXJ31EX11P2NV5/hi-how-zachxbt-traced-a-31m-bitcoin-donation-to-a-flagged-wallet.jpg"
     },
     {
       "cat": "Crypto",
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
       "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg"
-    },
-    {
-      "cat": "Crypto",
-      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-      "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M668WKWWM9YJGJA1PV483QEA/zcash-proposal-grant-allocation.jpg"
-    },
-    {
-      "cat": "Crypto",
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-      "source": "cointelegraph.com",
-      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png"
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg"
     },
     {
       "cat": "Science",
@@ -283,6 +283,13 @@
     },
     {
       "cat": "Health",
+      "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+      "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that co",
+      "source": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm"
+    },
+    {
+      "cat": "Health",
       "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
       "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement",
       "source": "sciencedaily.com",
@@ -310,11 +317,12 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
     },
     {
-      "cat": "Health",
-      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-      "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in li",
-      "source": "sciencedaily.com",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+      "cat": "Culture",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
     },
     {
       "cat": "Culture",
@@ -323,6 +331,14 @@
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png"
+    },
+    {
+      "cat": "Culture",
+      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+      "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+      "source": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d302/live/23a952f0-053d-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "cat": "Culture",
@@ -342,27 +358,11 @@
     },
     {
       "cat": "Culture",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
-    },
-    {
-      "cat": "Culture",
       "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
       "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
       "source": "bbc.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg"
-    },
-    {
-      "cat": "Culture",
-      "title": "'Giant of Northern Soul' Russ Winstanley dies",
-      "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-      "source": "bbc.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg"
     }
   ]
 }
